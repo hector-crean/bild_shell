@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Hector.C/typescript//**)",
+      "Read(//c/Users/Hector.C/**)",
+      "Bash(find /c/Users/Hector.C/rust -maxdepth 2 -name \"Cargo.toml\" -exec grep -l \"bevy\" {} \\\\;)",
+      "Bash(find /c/Users/Hector.C/rust -maxdepth 2 -path \"*/src/main.rs\" -exec grep -l \"bevy\" {} \\\\;)",
+      "Bash(pnpm add:*)",
+      "Bash(vp add:*)"
+    ]
+  }
+}
